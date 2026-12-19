@@ -1,256 +1,256 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T12:24:55.283935+05:30",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:10:40.917978+05:30",
   "articles": [
     {
-      "id": "ed065795595f",
-      "category": "China Logistics",
-      "title": "Kuehne+Nagel to buy Danish logistics group FREJA - Scandasia",
-      "source": "Scandasia",
-      "published": "Fri, 18 Dec 2026 06:49:19 GMT",
-      "snippet": "Kuehne+Nagel to buy Danish logistics group FREJA Scandasia",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EZEp3VHhSaU83TW5qcjNNWnM1US1Id0tsRUxDdk9wZURLZlhKUE11cmI2QnBFclFIem9Cc2RBQlVNa25LbXlqNThXNl9Yd0dVMTF0RFZvOUVnMHBXTDVfaGkwRVZTaUJFSXp5YldXaWJUYi10cFFranl3?oc=5",
-      "inference": "Acquisition strengthens global freight forwarding networks, facilitating smoother Europe-Asia transport corridors for exporters."
-    },
-    {
-      "id": "c976050e23b3",
+      "id": "9254ee9292cc",
       "category": "India-China Trade",
-      "title": "Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report - ET EnergyWorld",
-      "source": "ET EnergyWorld",
-      "published": "Fri, 18 Dec 2026 06:42:43 GMT",
-      "snippet": "Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report ET EnergyWorld",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeXJSb2hWeG90Si1veWhRYWE1YlhwNVd5SHFreTJNSzlqb0VCT2Eyc0xiUlNSYVFLTFJBVTZTWldRNWRKTDZjNGRqZWpVSkJWSDZfc1BsMklPM1dPb2cyNFREbzBqOXVxb0xFVzYyUzNHZTktYlZ6MWhDZnVMTmlNWmhVM0hVRWw1Y3duY3VEZGRVdHZwaWR2MERmMVJLZVRlX2RJb2hZb1k5OExqUjJqMjFINlRwUkRiSHNNTFh3OVJLYmxxcmVyeUROZFBwS0psUmk1SksxTjdPUXFPTWtkazI2blFaM2lhc3dKODFXX3JieDFk0gH6AUFVX3lxTE5uRGhueHkyY1kxSVY2c3RrNWxwMjV4b2Exc19zOVBVZV9YT1EzaTBvTEE1VHp0azdMWEFkSFVESk5HSWt2ZHRJdDdNVTQ5SmVfN3JJMlJTOERCTHgwd0NrX3c1Z0lvV0taVEpwc3FnRjBGT3JuSHR1U3ZaREVpU09uc2JpWS14VlotRExtdkdTQjBVTW5pdlRiaTcxYVdZTDB2c3JOcUdUYlMxUzdoRC1VaGN3SWxUYWtjVU43SVFnVXBDcjg5QWJpUWZqVzUzYnAtYVlYZU5FOUI1VmZaS3RGOF83SUpEMlJJTXVtWkdOdDlXV0JmclNncmc?oc=5",
-      "inference": "Prolonged high oil prices will maintain elevated bunker surcharges and transport costs for Indian and Chinese traders."
+      "title": "India’s electronics exports set to cross 50 billion dollar in first nine months of FY27: Himanta Sarma - tennews.in",
+      "source": "tennews.in",
+      "published": "Sat, 19 Dec 2026 06:25:32 GMT",
+      "snippet": "India’s electronics exports set to cross 50 billion dollar in first nine months of FY27: Himanta Sarma tennews.in",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3Jmc0VSb3NMUUdkRm90T25hNE9ROUNxel9sUVFtMWZtbmVoaXZteUdpc1FtNHU4RTltaEZfV2ZoUC1JYjdTLXI0QXlYaUdrSVo4bzJtRnpLREctUUZyZXJwX3JGcUIxN1Rnc2l0SElIUUgzS0IxM050VXduYTd1UDhoVFlmdkcwazlRZkNnT25tdUdQRzA3eE1XRW92Si1NVjNpZ3VNblBfUXNxTjNhM0ZkTGhTUWdjc3Z2bw?oc=5",
+      "inference": "India's surging electronics output accelerates supply chain diversification away from China, boosting high-tech air cargo volumes."
     },
     {
-      "id": "f0b47a5e6c2e",
-      "category": "Spillover",
-      "title": "Baltic Dry Index extends losing streak to six straight sessions as all vessel segments decline - BigMint",
-      "source": "BigMint",
-      "published": "Fri, 18 Dec 2026 06:38:12 GMT",
-      "snippet": "Baltic Dry Index extends losing streak to six straight sessions as all vessel segments decline BigMint",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX0I2eFltcGJJYlFfeW5raW44MDdJRmdrWU1YLS1BR09vTDZ3OFRuajVIaDVBc3U0TnRBSnFoMFpKTmFIaHZ5b2lpTmFSWWR6dW9iT1VoM2R6LThfTkg2NGlna05qckgweFZVVDBBQ2hrZlFibnJWNlhwUFA1aFhvMmd2eFZhOVI4Zy1NZmVsN0lDOUpCQmlVWjJDdWhGaVc5VzJDTmIwYUYtSnhTZnQxZ0tOdmZDTUFUSl9CRGFsV0p3YzYwRHdSNDJqcG5lbVlqVGlKNG5ZNA?oc=5",
-      "inference": "Falling dry bulk rates reflect weakening global demand for Chinese raw material imports like iron ore and coal."
-    },
-    {
-      "id": "bea00dd6c379",
-      "category": "Spillover",
-      "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
-      "source": "Reuters",
-      "published": "Fri, 18 Dec 2026 06:37:54 GMT",
-      "snippet": "Behind China's renewed push to turn geopolitical turmoil into yuan gains Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
-      "inference": "Increased yuan settlement reduces exchange rate volatility risks in bilateral trade between China and Asian partners."
-    },
-    {
-      "id": "b7eaf13ed5ee",
+      "id": "c68e801b0ef6",
       "category": "China Logistics",
-      "title": "Trouble in China’s Richest Province Tests Limit of Backing State Enterprises - Bloomberg.com",
-      "source": "Bloomberg.com",
-      "published": "Fri, 18 Dec 2026 06:35:06 GMT",
-      "snippet": "Trouble in China’s Richest Province Tests Limit of Backing State Enterprises Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOemRFbWo5d1hzZUJEQVUxWDZYOWxucVJEaU9Vc0JrMjF5clJhOVZja2RCV2hOdXl2TXlNSGNYaXZydkNFblNzNGppV1lzNktHWURpd2N6SzhReFVManN1ek5vQUVmWVZyaTVCb0lOZklCZTlJdTh2VjAyRVU1b3NYdHRpSHBpUEJfUi02R3gtUjV3S0hwMnFGUy1leUMxM2dIakRtOFM3bjlpQVlxdGhnWTVEdzhjMFF4bmROUXZjVF91QURBLU5NZFRn?oc=5",
-      "inference": "Financial distress among Guangdong state enterprises could disrupt local manufacturing output and export supply chains."
+      "title": "COSCO Shipping Heavy Industry (Guangdong) Delivers Fourth 7,999 DWT Methanol Bunkering Vessel Ahead of Schedule - iMarine",
+      "source": "iMarine",
+      "published": "Sat, 19 Dec 2026 06:21:31 GMT",
+      "snippet": "COSCO Shipping Heavy Industry (Guangdong) Delivers Fourth 7,999 DWT Methanol Bunkering Vessel Ahead of Schedule iMarine",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kUzk2bkh5RlI4WkNNVURoZ0Q2azVCcTZQRkxKLVJqRjlqRGNQTkxBZWpCQ2xGMDV2ZVg5T2tjLXBucjdDd2ZBTElOZHFLc1E?oc=5",
+      "inference": "China is scaling up green bunkering capacity to strengthen its leadership in low-emission maritime shipping infrastructure."
     },
     {
-      "id": "1d719ba96c93",
-      "category": "India-China Trade",
-      "title": "Waaree, Premier Energies, Emmvee, Vikram shares: JM cuts targets for solar module players - IndiaIPO",
-      "source": "IndiaIPO",
-      "published": "Fri, 18 Dec 2026 06:33:16 GMT",
-      "snippet": "Waaree, Premier Energies, Emmvee, Vikram shares: JM cuts targets for solar module players IndiaIPO",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTJxcTgtVnVPdjM5SmJTcklLQ0JxWGVvZGZWZTN5SENfVTlvb29JdEd2VjNldEM3bGR2RG5iQ3k0M0dyeXBRbnFjMHlrSC1WMUdIM2hnZU84RjR6TnlBSDYwYnVkQlBIeXNvMGpDanRZYk9lNm5QUXdxQ09TeUR0Vm9mNUNHRXpDbGtEVTlERTd2RXo0VmZ5YnRCa2dGY3FvbWlWcl9WSEJqNXRKYTFtV3NpNjdWdGF2OE5YY1Nn?oc=5",
-      "inference": "Domestic solar margin pressures may drive Indian manufacturers to rely more heavily on cheaper imported Chinese components."
-    },
-    {
-      "id": "8133b38fecbc",
+      "id": "28bd65ddaf45",
       "category": "Spillover",
-      "title": "Indian Rupee edges up as US Dollar’s rally hits a pause - www.tmgm.com",
-      "source": "www.tmgm.com",
-      "published": "Fri, 18 Dec 2026 06:12:44 GMT",
-      "snippet": "Indian Rupee edges up as US Dollar’s rally hits a pause www.tmgm.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGFXeVhKZXRhNTFXcFc1alN0dTM2VUlicXNrbUJsSXpRYXlmbDMtZTVRWFJYX1lKNEQtMmY4Q0xiYkk0Vl96UkNSVkd3MHV4TVZNRjVQdTdxdVQ3NU9pVUdTMUVCOXZjYVMtVmdvcUpxbUw2NE45YVFJNzhUOTZ1Z1daN2xDUnNOcEhMWnA1amIyVVVaVkhDTGRfcndJUThWc1NseXRuS1RzY3BEeGpjNXItWFJiVG05MmtZSnZQQ1A?oc=5",
-      "inference": "A stronger rupee temporarily lowers the landed import costs for Indian businesses purchasing goods from China."
+      "title": "Trade deals with US, EU and Canada to give Indian exporters tariff edge over China: Goyal - ChiniMandi",
+      "source": "ChiniMandi",
+      "published": "Sat, 19 Dec 2026 06:19:42 GMT",
+      "snippet": "Trade deals with US, EU and Canada to give Indian exporters tariff edge over China: Goyal ChiniMandi",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0RsZ3VPRnZ5YWp4N1lncHpNQnNGVGJ4N2pINjNQZ2c2dDlFRnZ1Wld4WlhXWjV5b0NybHNYWi1Eamcyc2hhZ3VwY3lNUkFsVXY1anduOXp1ZXRINEMxNGd3LThZSWo2UlB3elM0M3NTWkJ5QmExanRtbmxDMmZOazVTbl9fdWlxeXgyYmN5bjRCay1lb2V5eXBnQjdMYThCcHdiczgtOEhKTVVrcmdHa2ZJeVhSZw?oc=5",
+      "inference": "Western trade agreements will enhance price competitiveness for Indian exporters, redirecting order flows away from Chinese suppliers."
     },
     {
-      "id": "0c889e21904f",
-      "category": "India-China Trade",
-      "title": "Car Prices in India to Rise From January 2027 Across Maruti, Hyundai, BMW - Trak.in",
-      "source": "Trak.in",
-      "published": "Fri, 18 Dec 2026 06:02:05 GMT",
-      "snippet": "Car Prices in India to Rise From January 2027 Across Maruti, Hyundai, BMW Trak.in",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3NESlpmNjhQOTg0NGtCNDRzQzV1WUJ6MWZDZGJKX2ZSbmdDdm5yeXdFd0YxNkd6Tkl5UzNQUUlTR3Q0bk1jRXdZMEplRkZFN2I0UGhoYkJEWkVDZW9LX0YyY1pFekRzdVBUbFJ0VWh6a0hGTUpKc2s0XzNGRm5XekJBelA?oc=5",
-      "inference": "Rising domestic auto prices signal input cost pressures, potentially driving demand for imported Chinese auto components."
-    },
-    {
-      "id": "4b3418a131bc",
-      "category": "Spillover",
-      "title": "Brent falls to $89.41 - Report.az",
-      "source": "Report.az",
-      "published": "Fri, 18 Dec 2026 05:57:19 GMT",
-      "snippet": "Brent falls to $89.41 Report.az",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwcXd3QkhNemFQdngyTVFFQjgwNFp3YWliMVBvU2NUYmhXWEFZQzZnTmVlc0pNeW1YZEw1RXRfMDZiUWRiaXdMd2x4TjdQcEhGdDhvVHZCTnRiSGY2?oc=5",
-      "inference": "Slightly lower crude prices temporarily ease bunker fuel surcharges on India-China maritime shipping routes."
-    },
-    {
-      "id": "7269acf137da",
-      "category": "China Logistics",
-      "title": "China: Ningbo-Zhoushan Port’s annual bonded LNG bunkering volume tops 300,000 cbm - Manifold Times",
-      "source": "Manifold Times",
-      "published": "Fri, 18 Dec 2026 05:53:57 GMT",
-      "snippet": "China: Ningbo-Zhoushan Port’s annual bonded LNG bunkering volume tops 300,000 cbm Manifold Times",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXlIWEdYYjRoTmVPd25JbnR5b0tVZ2FaMWVKdEx1TWxpS2tiUXBXd3FlS2ZUWE5DNWduSkdyZk5hbWZPUXMyX2ZkbTBHWGpjSmlycFQyRGh2ankwNjBZNUFHZHZsM1pJZ1BVbDhsd1E1SngycGRSS181UkgtUk9pWEZPZUt1ZDFvTGZ3NTdzUFlDWE4tUzZsOFFBR3FJR3Q1U3lPNTViWkI0amVnN0V4WlJ0SlQ?oc=5",
-      "inference": "Expanding Ningbo's LNG bunkering capacity reinforces China's position as a low-emission maritime refueling hub."
-    },
-    {
-      "id": "ee30ca51254c",
-      "category": "China Logistics",
-      "title": "US, China prepare to resume American oil supplies to Chinese market - Latest news from Azerbaijan",
-      "source": "Latest news from Azerbaijan",
-      "published": "Fri, 18 Dec 2026 05:51:39 GMT",
-      "snippet": "US, China prepare to resume American oil supplies to Chinese market Latest news from Azerbaijan",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFRsdGpvQ0w0M0t4NVdBRzd4SnEteHVWTzVMZUpKMTI3OHpYR1BTMVA2dmVoUTdrU19DbUdqNmQzRE82N0pMWnRkUzhPVUc4dV9JOVRfNU1zT2lzWG5IMjFQaG9sYXJxb0IzQjd0NnVudzdlR2RsZllEeUdIQXIxdWMyMldOUExTSUlmNThjU3A?oc=5",
-      "inference": "Resuming US crude imports diversifies China's energy supply, stabilizing domestic refinery output and export logistics."
-    },
-    {
-      "id": "fb4f0ab47936",
-      "category": "Spillover",
-      "title": "Crude Oil Futures Drop Amid Muted Demand - Rediff Money",
-      "source": "Rediff Money",
-      "published": "Fri, 18 Dec 2026 05:37:01 GMT",
-      "snippet": "Crude Oil Futures Drop Amid Muted Demand Rediff Money",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVo5dnFKdEtPQ0NPaHFpemkyNkRJcG1DTnZxSGgxNG5KZG9KMGg3aHBMdnVaekhXeU4xRkdINVlBRjdlVW1lY0FYQ092MFJrbjZtRkZGQnpZNURldF9tYm9BTmxCbmRZYUo3UjFsY2pFdkZ2QnZOaFFFT2c4YlNxdV9YbDFCbFd6MXdSNWtueXYyOUtTUGtr0gGcAUFVX3lxTE1vNU1uSEpCdkI3a0VDZ3cxckI4MktLMHFrYWpWR2wzNnY2alJtUXg2YTRPTlBKeVM5VUU3UUlsODBYVHd1S1Z0V3ZYbDVKUVViMzkwMWtfXzFvY2toN2xnZ1dac3VsNDlWRVVCa2QzY3BWLU9NYmR1ckN2S2E4bVFLblJsVkt2SGVmVzBuTk5ranR0SEtmeTlsV1dGRQ?oc=5",
-      "inference": "Muted oil demand reduces overall freight overheads for Indian and Chinese logistics operators."
-    },
-    {
-      "id": "db8ca3c75aed",
-      "category": "Spillover",
-      "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Investify",
-      "source": "Investify",
-      "published": "Fri, 18 Dec 2026 05:34:48 GMT",
-      "snippet": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium Investify",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZmFNZzVUWkYzWk9tOERnVjBKVmRMRXBtMS1YQ1B1ZDkzTmJvSUFldUtmZjU4WFFKUGFuTVE5RkRIUDN1N1NNTWdiSXhWb1hha0pyWENPM0J3VmZVcUMwU0p1elZwdjQtTkFCamVVMUVaSk44elhjRlZJbXI2NnpKRW1LSHdBR1RUNDZDaUIwd0psZFF5dkU3N1B3QjZFVW8waElwTkZlVkJOUXMxWDdrWTFZOWJBbzFFWEN6Rw?oc=5",
-      "inference": "Middle East tanker risks increase war-risk premiums and ocean freight surcharges along key Asian sea lanes."
-    },
-    {
-      "id": "15b9e1db56d7",
+      "id": "c94cce16b13e",
       "category": "India Logistics",
-      "title": "Budget 2027: Logistics Industry Seeks Fiscal Support And Faster Connectivity - BW Businessworld",
-      "source": "BW Businessworld",
-      "published": "Fri, 18 Dec 2026 05:34:47 GMT",
-      "snippet": "Budget 2027: Logistics Industry Seeks Fiscal Support And Faster Connectivity BW Businessworld",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN1I4YjIyTExXUzVoMmN0a1N3VzVYeVU3N2VpOGdpZU16VFcwWWw2bC0yV21EZ0RrWWFlc3hpcXotemtZekhqUzlONzQ5N21fNVpzTGxFR2pYaDhycHJ5MklnQ25UMXpsMEoteXgtNUd0V2padDJjcW1kWTJ4eUcxd1ExOHNnZmY5N1NZRU9OSnRXUG15aVV1TGVqTTh0Mk4zbF9jdW1SQ3E3cktZZ2N3RlZGMElxM1EyT2tZ?oc=5",
-      "inference": "Subsidies and infrastructure upgrades could lower India's domestic logistics costs, boosting trade competitiveness against China."
+      "title": "India Launches First International Commercial Flight Powered by Indigenous Sustainable Aviation Fuel - Logistics Insider",
+      "source": "Logistics Insider",
+      "published": "Sat, 19 Dec 2026 06:08:46 GMT",
+      "snippet": "India Launches First International Commercial Flight Powered by Indigenous Sustainable Aviation Fuel Logistics Insider",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT0MxbG52VFpwbFdralo3Sk1TV0pMUTFKeXJpOHkyT181RTRjSDFDMEIySmxIc2hQOWx6QjhhNkZGUTBIMndoMzZkTjRKWXMydzdWZjIzSlFWam8teEN6NGNTaVpTV0l2T0I2c1UtLTlNQzh6dld5eWVwTzVSY2w0SjJDS3pPelBNUXJFYTc3T0UwZVZEMDBaZVRkbHhuY1BfMnN1NW5KWEh6cUpRTUg2a1p1d1hnSElPNnB0VG5yYUwxQmJDaHNGOUNkSjhrZw?oc=5",
+      "inference": "Adopting indigenous sustainable aviation fuel positions India to meet strict European carbon compliance standards for air freight."
     },
     {
-      "id": "26e042177a85",
-      "category": "India-China Trade",
-      "title": "BMW, Mercedes, Audi Will Be Cheaper After Import Duty Slashed To 10% - Trak.in",
-      "source": "Trak.in",
-      "published": "Fri, 18 Dec 2026 05:34:30 GMT",
-      "snippet": "BMW, Mercedes, Audi Will Be Cheaper After Import Duty Slashed To 10% Trak.in",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNmtnZ3RhUm5TY1JKVE5pQ0ZOMXZhMWVISV9odWl5b0dZLUJicWZKNnVpa0RvRWUtVkk1MC1DQVNULXpwQmdNaFdwUGIxcU1mYXpCeEJsQUR1bmdGazVCazFLcTFCZmYtS3o3ZUNRWVpvVVNxSG4zVWpzdUhySWh4VE9RTkJkZHIxLXdMdQ?oc=5",
-      "inference": "Slashing import duties alters luxury car trade flows and alters regional assembly supply chain strategies."
-    },
-    {
-      "id": "8a0b412ab8b7",
+      "id": "1d140f19da3b",
       "category": "China Logistics",
-      "title": "DRC customs orders hold on mining exports in Haut-Katanga - energynews.pro",
-      "source": "energynews.pro",
-      "published": "Fri, 18 Dec 2026 05:31:55 GMT",
-      "snippet": "DRC customs orders hold on mining exports in Haut-Katanga energynews.pro",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXFHcTRLZy11RTdRaWNjN3hBdFpCb2RSNFdFX0pOcE1UeVJqYV80dmNiZXZ1SGduNGhkUkRpcGFpcVd2UDBUNmFWOExfQlRiMGlJQU9ITmxvQms0UzNpMUUyd2w3dWZHWHJpOEJ1Q1N0M01jM01mSWpUSWd3WmJqYjlybkF2SWUwZU5r?oc=5",
-      "inference": "DRC export halts threaten raw material inputs vital for China's battery and electronics manufacturing industries."
+      "title": "China's first bonded zone for dedicated cargo airport to be established in Hubei - China Daily",
+      "source": "China Daily",
+      "published": "Sat, 19 Dec 2026 05:56:49 GMT",
+      "snippet": "China's first bonded zone for dedicated cargo airport to be established in Hubei China Daily",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnVEdnODBPS3R3Wl80YTliWkRXSDMxdGxOakMyRy1NNlhMVXZ2RkZlNmhXRWFyVFZLRXQ5Rk95YmllXzJndngwTkhmRUVOU09MNUFSMlc2TDRuOEFNVDJfbTBMamdDbFJpdXhreF8zcXcwY09JSmRZbU1HN09Idw?oc=5",
+      "inference": "Establishing Hubei's bonded air cargo hub reduces customs delays, bolstering China's cross-border e-commerce export logistics."
     },
     {
-      "id": "1c4e29d79095",
-      "category": "India-China Trade",
-      "title": "How China’s PV supply-demand shifts are reshaping global manufacturing - Saur Energy",
-      "source": "Saur Energy",
-      "published": "Fri, 18 Dec 2026 05:30:37 GMT",
-      "snippet": "How China’s PV supply-demand shifts are reshaping global manufacturing Saur Energy",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXdUMjlFT2psWURFSzZ5OWw3NXR2YXBxUjNFWUVISWhlZnlQLVo4UTFybUVqSlNwSnBTdkxfTGJCX3g0LXotN2tZc1FyRlJ3VDU3M2pfcTdnZW5Pbk9pS2pkSmdSa1NOTno5VExPS3lGX1MyQ2Z1ZkJFaVUtRUtfNGhOYWR5d0ZHZ2FKWGVxcGYzSUo4dEZfY1EtbDZWUGlWZk5IMklvN092bHA4X3VMVjY4a2RGMkV6a2M0OVFFWEU?oc=5",
-      "inference": "Chinese solar oversupply forces Indian manufacturers to re-evaluate component sourcing and press for trade barriers."
+      "id": "c215f104525e",
+      "category": "China Logistics",
+      "title": "Trump Proposes Shipping U.S. Crude to China for Refining, Tapping Chinese Refiners' Idle Capacity to Meet American Demand - BigGo Finance",
+      "source": "BigGo Finance",
+      "published": "Sat, 19 Dec 2026 05:55:00 GMT",
+      "snippet": "Trump Proposes Shipping U.S. Crude to China for Refining, Tapping Chinese Refiners' Idle Capacity to Meet American Demand BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMazhEd1pXWFFWeVdJTC1NZnBrX2lLcGI0bEFDZ284RDNtQ0VpOG5pVnU3S2ROcjducThXRDZyY3ZQRF84Q1FQb3ZEWko0REk2RVFOenNMQ0dmbDZaNm5EdTVnXzFqNzNJdVA3eERNRGJhS19VZEE?oc=5",
+      "inference": "Refining U.S. crude in China would increase transpacific tanker shipments and optimize Chinese downstream oil logistics."
     },
     {
-      "id": "c1ee194a3cac",
-      "category": "Spillover",
-      "title": "Crude Oil: Oversold signals trigger recovery; despite bearish fundamentals - Business Standard",
-      "source": "Business Standard",
-      "published": "Fri, 18 Dec 2026 05:22:30 GMT",
-      "snippet": "Crude Oil: Oversold signals trigger recovery; despite bearish fundamentals Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTmZCRUI1bWxsaDNHNmUtNmtPYjV2YzA0RnNQeWl6TFZISzV1a1UyTlFhdk4zejdpYldZYmdNV0JNV0lGdG14WEh5M09kSk0yRFBCU3ZYc0JqdUZCV0ZRUHkyUDBvOFU4QjlwbnB5SDVBRWhMd3NDUjlTNWd3RU1lVjRiOFhmQm85Mk9lTEVfQkM5YWlMTGZVMXBPWG5KLXVCX2pHUmZyd1pMbTVGZlpQNERQREh2VWdmNW5uSTB3dFk1VlpGWDR0SFE4QTQtamhHeWMycF9QeEk3WXFibmZUd9IB5gFBVV95cUxPSjc4TEwxZmVEakJqVHlSdzQtYlE5VEN0bU9jVVdaRFFyVVF1WXVYbDFMblJQeW40TWdWV2c5SldabW5oRE9RSEdIMEtmeXg2X3JKRXVaMFZubUFwWFFPMWprbHZvR0xLS2FReXozOWpRLXNwZk9FeUJUZnd6aUdSQXF1Mlcwcm5Ca1J5eUVyNE1kR0RVZWh4OXU4bkh3YnB6X2RMMW5oTmp4MjVxNVVNWE5Ybk5pZW5PQmtfZVNrZEF5T3RQR3N4ZENnT2lPbFVBVXVzXzFuOEgzYmxkZUtDSktiX0hQdw?oc=5",
-      "inference": "Volatile crude prices create freight rate unpredictability for carriers serving major India-China trade routes."
-    },
-    {
-      "id": "8bcc45ec2dbd",
-      "category": "India-China Trade",
-      "title": "India’s electronics exports expected to reach $50 billion in first nine months of FY27, says government data - tele.net.in",
-      "source": "tele.net.in",
-      "published": "Fri, 18 Dec 2026 05:20:57 GMT",
-      "snippet": "India’s electronics exports expected to reach $50 billion in first nine months of FY27, says government data tele.net.in",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaGVIbFBURUFVYldXZUhBNXQ4US1FVFdrUWRBT1NaMS1Gal9QdlVWVENTV181RXlIMTRSYnppWmhTUl93cHVfQzBxNUpfRlNlY01EaWE2VFlHVVlzbEgzTXNfQXFrX0lBMXRjWXJHZjAwRmZxUjhRRTZ6dVo4bFJYNnpKMmtadEh3MXJScnVRSWlxQS1GNXNSc3BEUjVQaEFpZGtISEJlS2pTRUpWVmRDdDVXaXh0X1djOWVvbkdyNFRqblk5TXFHc1UwbXpyY0pKUURDT2VPLXcwSkUzUVpTQ1JB?oc=5",
-      "inference": "Surging Indian electronics exports will drive increased inbound shipping of sub-assemblies and components from China."
-    },
-    {
-      "id": "e26be32ad0cd",
+      "id": "91f3ed221697",
       "category": "India Logistics",
-      "title": "China, Pakistan agree to boost cooperation on ports, maritime security in Indian Ocean - Telegraph India",
-      "source": "Telegraph India",
-      "published": "Fri, 18 Dec 2026 05:17:01 GMT",
-      "snippet": "China, Pakistan agree to boost cooperation on ports, maritime security in Indian Ocean Telegraph India",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcVlraWVnTXQyb2FtWEhMUVFSYkJVaEF0anRmcEllVXRoekRzTk10N2FEbXZYYzlNblh1TktZclRkcDUwbDBDR0RwYWJHNDFSWDFyWnEwZjZRRUhYVmlFRWYxeUI3YS04bWZuYnRWTkZDS3d2dVlxM2liWTl6Znd2NC1VN08zZzlWbEVoR0NWdXRGcGZFTW1tclV0UWlGOHFqNzczSHg2RV80SHNPNVQ5R2k5Y0IzUmRlSjBWTVpwVkEwckNLbjE4TUhsdDVOZ9IB0wFBVV95cUxPTHJESFpOZ05ZUjFBWmJKT3BZSGR6al93ZWhKQkhxSmllalAyZm92a0V6N2RYbF9LOVdjbGZ3SnkzcmU5MkpwRmRfXzk3RW12QUhxV3lsZ3ZudklaVEtsOTM2XzRwZXVnbXB0X1pWeVlrUFVqdnBYclhucnUweDYzVWdXZmY4bFg4SnZQNGdJVUQxQ2Jwc2xrQVZhYVQ5TEpLSXU0NHdyaEZBZjdDY3RyQzdJLXlsNWYyNGJ3VldDSkFaLUxvRmJkRlNZaXVlUmdhc28w?oc=5",
-      "inference": "Deeper China-Pakistan maritime ties alter Indian Ocean shipping dynamics and regional port competition."
+      "title": "Sixth Sense India Opportunities IV lifts AVG stake to 20.77% - Multibagg AI",
+      "source": "Multibagg AI",
+      "published": "Sat, 19 Dec 2026 05:52:13 GMT",
+      "snippet": "Sixth Sense India Opportunities IV lifts AVG stake to 20.77% Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcW9PQ2VXN2Nnc082ZFE0UlZFMUtVT3g4dXpTWGlhTFZobGpNY3J5cGdieENWZ3A4V1N1QjJYQTRLWUhndGhFYl9vZTEyQUVPQ2wzSThQM0Jid0c5Nm15RWJpZVZzNDN6bDVjTUw4blRQOGU3cXVmS1pDWnM0LWhrWkJoR29Ubmw5ZXdHZGx3NGRTcy1VdnRxYTJ3?oc=5",
+      "inference": "Increased private equity investment signals strong financial backing for consolidating India's fragmented domestic contract logistics sector."
     },
     {
-      "id": "951c24af6c24",
-      "category": "Spillover",
-      "title": "Oil Prices Up - 17-12-26 - Armenpress",
-      "source": "Armenpress",
-      "published": "Fri, 18 Dec 2026 05:16:00 GMT",
-      "snippet": "Oil Prices Up - 17-12-26 Armenpress",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93TzBFVlJDZWFJTVZMc1BtOWdlOExVMnNjOHd0di1KUHlYMXJFRHFnWDFCUDRPS2JVQnBKN0hxckRLbEdieFdjbW5NYW1wNEp2V0HSAVdBVV95cUxNUE5jcnpXQk45d1F5ejF6MlBWRW1OaDRPclJtUGFPNURKWUJjR0F6b2xsRjJscmltWjdaNUZyUXNYb016NjVBOUpXbVFJRldvR1VXYXBqOE0?oc=5",
-      "inference": "Rising oil prices pressure operating margins for regional air cargo and maritime logistics operators."
-    },
-    {
-      "id": "088cf2f1656f",
-      "category": "Spillover",
-      "title": "IndiGo share price falls over 4% as crude oil tops $89 amid Gautam Adani-Rahul Gangwal airline talks | What's next? - Livemint",
-      "source": "Livemint",
-      "published": "Fri, 18 Dec 2026 05:08:33 GMT",
-      "snippet": "IndiGo share price falls over 4% as crude oil tops $89 amid Gautam Adani-Rahul Gangwal airline talks | What's next? Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbXF6anZFLWRCbEh0WVUwejVEdGlwSi00SmZfYV9BWGloOWlZbGxLOU9XNnpkdXdkU1o0SWpaVXljMVRiUDgzZEQ3UkVESWNCSUZkUE1zYUJoR0dsMm9vcHg1dkdweGRxcVFVVVFPc3FPbE9rWlJHT1hPVGNyOFRYWU1URWFUZ2ZqZS0tZmF5by1ja0JGRkxoRG40eWdXcjMyMXhOVFFOY082UUJ2TzhoUEtIN1FqYVlOS2VyV3U2VWxKbk1YOVRIZDY5dGM3em1oX3k5U2lIUUs0cHUxUmN3RW5LSEFBeV9GMnRIWGFkRjBlbC1JaXRNRDBZMVJWN2JWcmlxRHFzeEJwdHPSAZACQVVfeXFMTkY4UFRJWFJ2bG5XM0VxcF8wbXY3eHFKYnk2X21NaWV5Rm1CMU1zb1RQWHVTY2NDMXltbkE1TDMxT2FuTGxIcjFBSlNLTzE3TkpPbVoyNEtoR1RFZmhacWN1aUZCeEVtWFFieHo3ZzRMQmlLWmtLd0YtLUsyRzY2RXdTbVdpWFFoWEJhQmtLYUw5cTRsSGFCd2lEc2Z4M1luckUzVnlfUUh4cnBreTl4U2VDZDduWG05N1JoYjhUZVlhQXc5MVhQUXl6a3pDV2NNNXRvVG1QRnNDWm1WOXp0VXdmV2t3RnZOX1lPaVdTX3lzb2Q3S3Q4SEpZdHNKM09JMDR3cV82cEtjVHFmMTA5Mlc?oc=5",
-      "inference": "Higher jet fuel costs constrain profitability for air freight operators handling time-sensitive trade across Asia."
-    },
-    {
-      "id": "c27a7262b46c",
-      "category": "China Logistics",
-      "title": "OnePlus 140W Charger Launched With Three Fast-Charging Ports; Here's What Makes It Different - My Mobile India",
-      "source": "My Mobile India",
-      "published": "Fri, 18 Dec 2026 05:06:39 GMT",
-      "snippet": "OnePlus 140W Charger Launched With Three Fast-Charging Ports; Here's What Makes It Different My Mobile India",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLTI4UDhMWGRaaUoya21HMmZqNTFpeVpFd2ZLRkFuWkdiV0JxS29XdGwwdjh2X2ZPMllqV1E2WnZId1NSQ2pDaTJNSGRrenN4dGlkS3BhNVFVZGtDVkF1S19qckY4ZVk3dXp0enpDa2RYX1lESWNqMm5FaVdwWWowOTh0bU92NGoxUFcwTWxDWDNXVnBFdGdsclBYdVB4WHZfWGV5eEZHLW1xd05Yang3QWVfRFBuZlZFd0JuTjJ3?oc=5",
-      "inference": "New product launches underline steady consumer demand driving imports of finished Chinese electronics into India."
-    },
-    {
-      "id": "86ff706ab275",
-      "category": "China Logistics",
-      "title": "One year on, Hainan FTP sees fresh momentum from expanded opening up - CGTN",
-      "source": "CGTN",
-      "published": "Fri, 18 Dec 2026 04:57:55 GMT",
-      "snippet": "One year on, Hainan FTP sees fresh momentum from expanded opening up CGTN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTEtLNURKS0k4Q1NrZURYTWZjNzZxMWlXUHpzSWZhQ1ZKcUI1S0NaTUE0TDdnRGQ4YTFycG1vRWNYRHc1dmYydjNNV2M1ZUNjNG1SU1RpbXJ1MFk2VjdWVnRNRWE4Q2czM1pQSlRFaEtIQVM0OFBXNk1lUGlVcjBNZEZ0Y1duckU5enItbktyMk55OXB2Qmc4Ny1rU0FhOHR3d1ZVb0lsX3c0Rm5ISnpWV0p1YmpZejVtMUNBUndtTFpwUQ?oc=5",
-      "inference": "Hainan’s expanding free trade port offers streamlined transit routes and tax advantages for regional supply chains."
-    },
-    {
-      "id": "2682a2f822bf",
+      "id": "2534a9620bbb",
       "category": "India Logistics",
-      "title": "Delhivery opens 4,580 walk-in booking centres across India - NextBigWhat",
-      "source": "NextBigWhat",
-      "published": "Fri, 18 Dec 2026 04:56:11 GMT",
-      "snippet": "Delhivery opens 4,580 walk-in booking centres across India NextBigWhat",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3ZFZ1ZqaXBDc3ZQb2dISVZ2bVQ1SVJ1Vnh4SmJ4eF9WRjg0QUJxMjlZSWtqdDM4YWRTWUxOYVRpSzNpcUdJZmFtZkZBZXhrTTBna3JaTGZQVzF2NGR1STI1VmdVVE9qQzFNbGdQSWlBbjlHU291bU42QVc4MW1Ub0QwU01TVHNjWGc?oc=5",
-      "inference": "Delhivery's network expansion strengthens India's last-mile logistics infrastructure for distributing imported and domestic goods."
+      "title": "AVG Logistics Limited: Sixth Sense Holding Rises to 20.77% - Multibagg AI",
+      "source": "Multibagg AI",
+      "published": "Sat, 19 Dec 2026 05:51:42 GMT",
+      "snippet": "AVG Logistics Limited: Sixth Sense Holding Rises to 20.77% Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDVHRjVMYS1zaThtdGFKcWtabFItZWJYV010U0ZINVRRRHRWVUJGS1g0XzlpcTB0dnlPZXM3NjU2UTc2SjBDR1JZTWVQUi1pMmpBaF9wMGtRM0oyNWx2ZUZfU1hmMVllYTlwSGsyUGdUcDJ1V1BRbXhtVVdpY1VyNnI0VG4?oc=5",
+      "inference": "Expanding institutional equity in AVG Logistics provides fresh capital to modernize warehousing and fleet infrastructure across India."
+    },
+    {
+      "id": "aed377f2bc7f",
+      "category": "Spillover",
+      "title": "Dollar Strength and Rising Crude Oil Prices Weigh on Rupee; Indian Currency Sheds 11 Paise on Weekly Basis - Hindusthan Samachar English",
+      "source": "Hindusthan Samachar English",
+      "published": "Sat, 19 Dec 2026 05:51:05 GMT",
+      "snippet": "Dollar Strength and Rising Crude Oil Prices Weigh on Rupee; Indian Currency Sheds 11 Paise on Weekly Basis Hindusthan Samachar English",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjg3WkVaaGtfTUo3WkNVc1VsQ19seEVHUVZtdmFsd1JyTUhsc2RHX2VWalE5Y210cGVyU2V4ODZ6bHBLMy1vUjBxeEdaQzdlWWlSVFhIUWdaN3ZGVzZfM2s5OUlrMXpQaTVNTENXa0pvT0ZpQldiNC1lZWN0TGIyd2xRd2k3ZzRNN3VuX19R?oc=5",
+      "inference": "A weaker rupee combined with elevated crude costs drives up domestic transport expenses and import freight bills."
+    },
+    {
+      "id": "2a253a67293c",
+      "category": "Spillover",
+      "title": "How China Manages the Yuan Across Two Markets - https://streamlinefeed.co.ke/",
+      "source": "https://streamlinefeed.co.ke/",
+      "published": "Sat, 19 Dec 2026 05:42:28 GMT",
+      "snippet": "How China Manages the Yuan Across Two Markets https://streamlinefeed.co.ke/",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalU4YVE1dXo2N3ZGcjh2QTBIM0dWVnRWdHFwVmh1bVNmMFBYbEpnLVU2eXQ1WVBNOVZmSWptZC1XR1hHQmVNNUE1VEw4aF9HdlBnVzl0bmpiQmx5OGh5cnJLdWNDVDN5V05QQW1Rdzh6MzRQLURzbFMxSWNSSlRuZ3hQRDdUUQ?oc=5",
+      "inference": "China's dual-market yuan management helps stabilize export pricing, shielding Chinese logistics operators from severe currency shocks."
+    },
+    {
+      "id": "f3f808e01a57",
+      "category": "China Logistics",
+      "title": "COSCO Shipping Specialized Carriers to Build Nine 11,000-CEU PCTCs at GSI and XSI - iMarine",
+      "source": "iMarine",
+      "published": "Sat, 19 Dec 2026 05:35:28 GMT",
+      "snippet": "COSCO Shipping Specialized Carriers to Build Nine 11,000-CEU PCTCs at GSI and XSI iMarine",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qcXJ0M1JGZXVQUFEwejFJVVFrVnlYMHFGV1dTcldJVFRIQVJjdVg5X1h6eV9rbVFtOVFmRGk0SWQ1X3FLR3A3VEZLUXJOWUk?oc=5",
+      "inference": "COSCO's massive car carrier expansion directly supports China's booming vehicle exports with dedicated maritime capacity."
+    },
+    {
+      "id": "db8ee80f114e",
+      "category": "India-China Trade",
+      "title": "China’s Expanding Influence: How India Is Meeting The Challenge - News18",
+      "source": "News18",
+      "published": "Sat, 19 Dec 2026 05:27:36 GMT",
+      "snippet": "China’s Expanding Influence: How India Is Meeting The Challenge News18",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVh1SzBBS09VNS1hb25HVU5PemNST2p6ak9fd0M3MkYwWVVLMkNXeXJObU9ra2xMa2oweWxZMkp1ZkxTbW1iZUFNMm1UR2NPMHhfYklYSV9uUVF1UWdsTGFFYzMxLWRGcjlBR0JERGZqUTFibUFCQnFjYjY0Z1pmdi11d0dvQzl5Y3NOT0tYUHF1a21EdlBlSy1RUkhyXzFvN21BVHFUV1cyQzkteG1LelpyNNIBswFBVV95cUxPVVh1SzBBS09VNS1hb25HVU5PemNST2p6ak9fd0M3MkYwWVVLMkNXeXJObU9ra2xMa2oweWxZMkp1ZkxTbW1iZUFNMm1UR2NPMHhfYklYSV9uUVF1UWdsTGFFYzMxLWRGcjlBR0JERGZqUTFibUFCQnFjYjY0Z1pmdi11d0dvQzl5Y3NOT0tYUHF1a21EdlBlSy1RUkhyXzFvN21BVHFUV1cyQzkteG1LelpyNA?oc=5",
+      "inference": "India's strategic countermeasures against Chinese trade dominance push local manufacturers to build resilient, independent supply networks."
+    },
+    {
+      "id": "3b9d9c8b6fdf",
+      "category": "Spillover",
+      "title": "Oil prices rise in global markets - Apa.az",
+      "source": "Apa.az",
+      "published": "Sat, 19 Dec 2026 05:25:00 GMT",
+      "snippet": "Oil prices rise in global markets Apa.az",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zSklZZnhIX01Bb3Uxc2VfZnVCSE42d0t2bjY0RWRiQy05QUNyTFk0NHBSbzlRZWpMeVJDVk5PSXJKQ3owMVhsRXRVNnFGWktiUTNkQWJST0E3OW51WEhyaXVfQkpHWDR2S3BkajJRT3R2NGc?oc=5",
+      "inference": "Rising global crude prices will trigger higher bunker fuel surcharges across Asian ocean and feeder shipping lines."
+    },
+    {
+      "id": "1662ed24ba73",
+      "category": "India Logistics",
+      "title": "BPCL Holds PM Gati Shakti Workshop on GIS-Based Planning - PSU Connect",
+      "source": "PSU Connect",
+      "published": "Sat, 19 Dec 2026 05:14:00 GMT",
+      "snippet": "BPCL Holds PM Gati Shakti Workshop on GIS-Based Planning PSU Connect",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGdJWGhlNlZORmMwN2FYUWNSalVxdkU5QkhONkx3VUJqR1AtTGVYZjFqVlcxSzJvZlppNHpKcXFGY05rQ2dCNkdVNVpNOUEyeHJyNXBMWTI0cUU5TFdaYjQ0MjNyMV8tT003dUlDb1k3aXl6RGdZbmtSc3BkLXdfeUotSVByazEteVRBQ2ZzWUVQV2xvdXhuM0QwVGlPQQ?oc=5",
+      "inference": "GIS-based planning under PM Gati Shakti will optimize pipeline routing and reduce multimodal energy transport bottlenecks in India."
+    },
+    {
+      "id": "de0c24a53f49",
+      "category": "Spillover",
+      "title": "US adds 47 firms to export control list in crackdown on chip smuggling - TVB",
+      "source": "TVB",
+      "published": "Sat, 19 Dec 2026 04:57:00 GMT",
+      "snippet": "US adds 47 firms to export control list in crackdown on chip smuggling TVB",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcTgtRm15Vl9WWkFKaTktS2NvVy1aTVNqX2JtR3VGcnY1WVRlQl9LN3pSVjY1N2t6VElDbE4wM1BzcVRaSlFTTXgzUWFhR3VxRXVNdFBLSXVwTGVrdm11ODZsWmRDVU8yX3pYNXhaSER4WllUdVJyYzF4dWkwdzhDdEVLcHdDLXJLMUMwbm5hVXJqUi1D?oc=5",
+      "inference": "Expanded U.S. export controls compel tech supply chains to reroute components away from Chinese logistics hubs."
+    },
+    {
+      "id": "540115bef18d",
+      "category": "India-China Trade",
+      "title": "India's three trade deals to unlock USD 150 billion export opportunities, create 40 lakh jobs: CTI - ANI News",
+      "source": "ANI News",
+      "published": "Sat, 19 Dec 2026 04:37:00 GMT",
+      "snippet": "India's three trade deals to unlock USD 150 billion export opportunities, create 40 lakh jobs: CTI ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYmtka0FGcG1EbmZfdzF4ejVnM1FEWmNoc2hlcThEZWNwX25ldmZXZjJIT0hVNTBtTS15UnNsNlRrVmN4MkFCT0pnWGNjbFdpc0ozQURFUS1rWHc1cUlIYWo0Y01pN1BaRjlVanZPQmEyQ3hOWGJMMDktTkhqYlhHZUNRaTlMWlpyUWV2SURuUnNDcTdvX3pMX0hEU3J4QjJhcG5uaUNVd2p6MFlYNTZqbE0xVzRsMURKWk5raEZqQzhvN3F6ZzZLUjFmcFllQmZhWjJ1cWhGQkxFUExEQTVVOA?oc=5",
+      "inference": "Targeted FTAs will expand Indian outbound container trade and attract manufacturing shifts away from Chinese industrial bases."
+    },
+    {
+      "id": "9c32563f4ad0",
+      "category": "Spillover",
+      "title": "Pakistan, seven other nations call for end to shipping attacks threatening global trade at Berlin talks - Profit by Pakistan Today",
+      "source": "Profit by Pakistan Today",
+      "published": "Sat, 19 Dec 2026 04:33:40 GMT",
+      "snippet": "Pakistan, seven other nations call for end to shipping attacks threatening global trade at Berlin talks Profit by Pakistan Today",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdm4tSFFadXdDelNybTFOMzBlcTc4d2h3VWVKMTA0UlZ2NEVvVTU3QWtuaXdLT3BwU3NqbkgzbE1hTkRsUEFVUUh6cTJtM0tpZjR5M3BhdkFqYzJWZ3VjenA0ODExU2tSV0tJTjNQeVJDWUctMWRLUVAxZnF2MVYweEpxemh1V1BlcHNoUno5blFSX2Q0dWRXVm9IX3d1emx4Y2tQelEtUUZXWUxhcFZNY1dNR1Z5X1lvYmVGbXJ4dXVMOHROM19GLVVGcFV3UFhGeGphS3BrWFJmcnpVTk1ydllNQQ?oc=5",
+      "inference": "International calls to secure shipping lanes highlight ongoing Red Sea disruptions, keeping transit times and freight rates elevated."
+    },
+    {
+      "id": "4467ef714411",
+      "category": "India-China Trade",
+      "title": "US sanctions India-based firms over Iranian oil trade in major sweep across 7 countries - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "published": "Sat, 19 Dec 2026 04:28:37 GMT",
+      "snippet": "US sanctions India-based firms over Iranian oil trade in major sweep across 7 countries Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXNzcDR0MXc4MERWckI2VW5kZ1Jjb0VrNmdXejN3R0NQcDU2OG1FYWszZ1M5WXczcDZmb2U0SzE1Tk5uU3dFREE0RjY0b01NaFBOb2FpNXlvaU96ZzRvZnFXR0RyQUM4WXNLMWwzakF1akRmQ3Z4MTgzOHB2b3Z3d0pVaDVvcHJrLV8ySXA1VnNrWHREUktadWQtUmxpTWliZVFvc21mU1BjckdoMHBjUmxUWGl0cVFZOXBqOXA4cGI4R0F6b3AtNHJIelZTX1pYb25iNDV3X1HSAd4BQVVfeXFMUER3QzN1ZS1WYXRna0xnanI4UjdJNU5oZXBoaVRVWnhoZndWS2R1bEpwX0NhcHk0QTJ3TmlCRWFaeDR2dnFVTzZkanFEN2lxM0Q2UUNiM1VlYnFUWlo5Y3VPLVhBZ21MX3FyRjI4NW9ZT2U2ZHpWRVc5V0tVdWk5UlhWbGltcGZSVnpOcmJOZTdGdWRKQU9DR2N6V3g5ck41SmhHT3NXSTFva3oxRDc1SFJ2MFZPcS0xbktVQklNYjMxWmhxOGxhR05aSzZTNXMyYUpSRExoM0x1UGd0LU1B?oc=5",
+      "inference": "U.S. enforcement forces Indian maritime firms to tighten sanctions compliance on illicit Middle Eastern oil transshipments."
+    },
+    {
+      "id": "43d5f19128ef",
+      "category": "Spillover",
+      "title": "Rupee Touches One-Week Low as Companies Buy Dollars to Repay Debt - Goa Chronicle",
+      "source": "Goa Chronicle",
+      "published": "Sat, 19 Dec 2026 04:22:07 GMT",
+      "snippet": "Rupee Touches One-Week Low as Companies Buy Dollars to Repay Debt Goa Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzkwZmFISDcxSVV2aWJPd05JMmRmTkJySHQ5bnU3QTc1VndIcnlJS1YwQm85cjdQLXVPdFhYbk5GRmJnWHRlV3pOcHQ4X0x5WjVYbjJSd1gxQm5tNnJnV0tGdEc3TGlmUDNVcXY2elRZcmZETEJaUFJwSEM4VWtmcmFKU0lDMHIzUmhvQlZJLTNtN251VHc?oc=5",
+      "inference": "A depreciating rupee elevates foreign currency debt service costs and working capital demands for Indian freight operators."
+    },
+    {
+      "id": "3c3135812147",
+      "category": "India Logistics",
+      "title": "US sanctions two Indian firms over Iranian oil trade: Shipping agency and customs broker accused of facilit... - Bhaskar English",
+      "source": "Bhaskar English",
+      "published": "Sat, 19 Dec 2026 04:20:58 GMT",
+      "snippet": "US sanctions two Indian firms over Iranian oil trade: Shipping agency and customs broker accused of facilit... Bhaskar English",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekppYTNyYUhnTzJHQ3NnLXFUMURCNlUtNjk5OXExdHFzU0dTUWFTNm9BLXdwMV9nVnBQdXJkVEZfaHNOVEl1dUswVWRGc1dsZlFtZmpzcGFLYVlCcTVSUUhqd0dCWktpMDBtYkVqY0lpTnR6Q1RYZFp4STBIWkVXd1hrV3k1UjdEZmFmNkNYTllMbzBJc2lrSWZTWEQ1em1PWHBBZ3ZGZW11ZUlTRVRqaWhrSHlRZmgwSlRTd0IzSGN6c09la3VZOGV3Z9IB0AFBVV95cUxOZkJqbnlqQk85cjdHNmpwUl9kRlBOVWd1WS1sZi1VQXFnMmRyTC00ZERocDFTdFN3cXlDVzRrNWVwN3ZsVTVJUTJGSXFTSkRvbjM1UGNmRGRyVjA2d1N3YnpjNGFrdmlORFFsaXhUazBkREdEV00zVzBqVERDOU5nbl9EWGV2dVZfZjFKVWlzQU1pUEtibUhXWjQ2Y0JGbUt5U3Exa0ZScjBDdmFjbTB3ZjNWUnZlWlFZMFkyZkkwUm82dEdHM0tla0I4MDM0MENt?oc=5",
+      "inference": "Sanctions against Indian customs brokers expose vulnerability in local maritime services handling high-risk Middle East trade flows."
+    },
+    {
+      "id": "1ff12b688522",
+      "category": "India Logistics",
+      "title": "US sanctions two Indian firms, three executives over Iran oil trade - Rediff.com",
+      "source": "Rediff.com",
+      "published": "Sat, 19 Dec 2026 04:11:03 GMT",
+      "snippet": "US sanctions two Indian firms, three executives over Iran oil trade Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNkZGZXdveFQyRmplQzVjRE44U3k1Rjd1X2Q5WnRWaXpLNmxtSHVLTDFkUGRVV0lvVDRPSWtLNFA4U29mNnlkUndvSDViRGdYVDFZdDZMRXRXQXQzR0ljVm1kdTJhRjJyWElQYmFoc1JDMVZXdmNWMTB1NVdoUWN1M3VJNlJnMTlmOS1jU1RlRzVMRWVwTHNRajNhRURnQmh1SGEyUVAtWW1kdlZ0Rk0wTDdTN0nSAbcBQVVfeXFMTjdWN1QzRUNXZ3F1QmFhRHk5X0s5WGF0MERvazUzXzBDQ3NBOXlpbjJ6QXctd0dEU2U4emg1V2oxcEpRdWs2TGpFSVByWlhGRlhKNWRpSU0ybUdUc3R4U3lVWThuQU8zWWhRaGlVdUhRZlgzQWpGLTl3aFQxNllJOHhZRFEwTWVYVVUteWtrZnBuOE1HczNhMjVBS3NsaGFJemo2b05Rem9DMEFSUGcyVDBFSEtwNjBr?oc=5",
+      "inference": "U.S. sanctions targeted at Indian shipping personnel increase compliance overhead and legal risks for regional trade intermediaries."
+    },
+    {
+      "id": "f9fbd178026d",
+      "category": "India-China Trade",
+      "title": "India is 40% of key US drug ingredient suppliers: GAO report - Howl.link",
+      "source": "Howl.link",
+      "published": "Sat, 19 Dec 2026 04:08:15 GMT",
+      "snippet": "India is 40% of key US drug ingredient suppliers: GAO report Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4QTIwY3owTDBHcGxrbFpmbWNHRzRvSHgxZW4xakJ3WUFsc1pNT1hTT1ZBakdDQ09LdE5j?oc=5",
+      "inference": "India's high market share in U.S. pharma inputs secures steady demand for specialized cold-chain air cargo exports."
+    },
+    {
+      "id": "b3f3acaa1620",
+      "category": "India Logistics",
+      "title": "India–Denmark welcome landmark India–EU FTA, opening new era of trade and investment opportunities - India Shipping News",
+      "source": "India Shipping News",
+      "published": "Sat, 19 Dec 2026 03:53:04 GMT",
+      "snippet": "India–Denmark welcome landmark India–EU FTA, opening new era of trade and investment opportunities India Shipping News",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTElYOTY5M3pLT0hXZTMtUDBSOXY1blFBWF9qajlfSTBBNWZCQ0pKaWJIelpkcVZnRVpGNFMyNVI1c1l6ZkNTY1N1bjQ4aG1zS3hDdVJrNHNha3pGN3VzeldBVG5ITFltd1Ayd2RCb2k4S2VBZXR5a0ptZWlLMUFBX0hsb1pYUF9MbmJjN0RTZTZMZU1VNExBcFZpS29SSjFvZFN1TjBrekE0ZExKN3VXZ2wyYklvcVl2SU9pMm5EbGVaMHpCbVpFak9YZ2pQNE0?oc=5",
+      "inference": "An EU-India free trade agreement will eliminate duty barriers, driving growth in bilateral maritime freight volumes."
+    },
+    {
+      "id": "bcd7e9607dfa",
+      "category": "Spillover",
+      "title": "Fuel prices today, December 19th: Mixed global trends, E5 gasoline returns to 17,000 VND/liter. - Vietnam.vn",
+      "source": "Vietnam.vn",
+      "published": "Sat, 19 Dec 2026 03:51:59 GMT",
+      "snippet": "Fuel prices today, December 19th: Mixed global trends, E5 gasoline returns to 17,000 VND/liter. Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOWktZmZWWmRBRjEwVUY3NF8xU2RqZUpfZjR5a3A3a0JyUjQ4Xy1qc3owMlVaZUZWemV2RmtLdTA2dDdnckF1VlduRmxRM3ZxLWJoNjlnUXE4ZVk0dFJTTFJBdDNfLWlSMFc0NFpjbl9JblVnbVNqOTlKeDFoMEQ1SjFEQlpLWkhSX3hjeTJUUEFZRjFRVUlkMkV1MDFkeG9y?oc=5",
+      "inference": "Fluctuating regional fuel prices create short-term cost volatility for overland trucking networks across Asian trade corridors."
+    },
+    {
+      "id": "bc19150f0f46",
+      "category": "India-China Trade",
+      "title": "US sanctions 2 Indian companies, 3 officials over alleged trade in Iranian oil, petrochemicals - India TV News",
+      "source": "India TV News",
+      "published": "Sat, 19 Dec 2026 03:40:37 GMT",
+      "snippet": "US sanctions 2 Indian companies, 3 officials over alleged trade in Iranian oil, petrochemicals India TV News",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSUpEU1hEQVNVQlI5ZEdhME52VTEta3dKTGQ3ZVYteVRDdS1wVFF0aEtqTko1NHFBZVZFY0Q5SEdZeUR1UjRaWUE5X3BBR0hfcUdROTZ0dC0wNEFIbHF6bVd5dzZZN0ozQWQxbGtsazFSRG93OTd0RGFYXzlmRWVKbGRIbi1qdDh3SnBYcGpVNW1CVGlXc2I2VUFrSEdXaDlBMmVtNjBDR0t3MFBNT0Q5QkZQeUlVZTFfeE5iUTQ2UnYtSy1tVEZiTEZPV0NfMFFBVFE5S2V2WE83RURyRWMxSVRaSFLSAeoBQVVfeXFMTmhZaXlZWUMtZTByNjhPaHQtWXhsLVREbmpDUHBvUlJwVWNqeGtpYzRPek05VFU3Uy0yaGdUODNfUGY4cFFoV1hzY3hEamhFSVpzY3pKOFFhV0JZNVFwWmlobXE2TmE3dGIxblRZTUt6NWhkMGF0dFZIWk5LVFhHSlNyUzNSaDEzcDNIRmJrSlk3MUtvWkk2S21wYlN0cnZvSGllbmRhNVlETUVla0VqZFVXcnNEQzF6bFJOLVVvWGdIZ29xY0xDRHZ0T21ja29RYWZXZWRNVTJocksxOXJiWW9Rb3ZJN3Vad2JR?oc=5",
+      "inference": "Strict U.S. sanctions drive Indian port authorities and shipping agencies to heighten due diligence on energy cargoes."
     }
   ]
 }
